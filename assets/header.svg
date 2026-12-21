@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" role="img" aria-labelledby="title">
+  <title id="title">CANHHOCIT - Pham Huu Canh, Java backend developer</title>
+  <defs>
+    <pattern id="pixels" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="white"/></pattern>
+    <mask id="grid"><rect width="820" height="200" fill="url(#pixels)"/></mask>
+    <linearGradient id="accent"><stop stop-color="#67c23a"/><stop stop-color="#2c9a3e"/><stop offset="1" stop-color="#1e7a34"/></linearGradient>
+    <style>
+      .name { animation:build 10s infinite alternate; }
+      @keyframes build { 0%{clip-path:inset(0 100%);} 100%{clip-path:inset(0);} }
+      @media (prefers-reduced-motion:reduce){.name{animation:none}}
+      @media (prefers-color-scheme:light){.back{fill:#f8fafc}.label{fill:#334155}.name{fill:#0f171a}}
+    </style>
+  </defs>
+  <rect class="back" width="820" height="200" rx="12" fill="#0f171a"/>
+  <g class="label" fill="#d1d5db" mask="url(#grid)">
+    <text x="36" y="42" font-size="14" letter-spacing="2">PROFILE / CANHHOCIT</text>
+    <text class="name" x="30" y="140" font-family="system-ui, sans-serif" font-size="96" font-weight="800" letter-spacing="1" fill="url(#accent)">CANHHOCIT</text>
+    <text x="36" y="182" font-size="14">Java backend   ·   Spring Boot   ·   Applied AI</text>
+  </g>
+</svg>
