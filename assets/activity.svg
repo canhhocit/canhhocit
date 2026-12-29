@@ -1,89 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="318" viewBox="0 0 800 318" role="img" aria-labelledby="title"><title id="title">Public repository snapshot and most common primary languages</title><style>text{font-family:monospace;fill:#d7eee0}.muted{fill:#adc3b7}.bg{fill:#101c17}.on{fill:#64d994}.off{fill:#293d32}@media(prefers-color-scheme:light){text{fill:#112e20}.muted{fill:#375843}.bg{fill:#edf6ef}.on{fill:#137443}.off{fill:#c5d9cb}}@keyframes rise{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:no-preference){.on{animation:rise .65s backwards}}</style><rect class="bg" width="800" height="318" rx="16"/>
-<text x="28" y="38" font-size="20" class="">PUBLIC REPOSITORIES  /  FIELD NOTES</text>
-<text x="610" y="38" font-size="18" class="muted">2026-12-28</text>
-<text x="28" y="106" font-size="50" class="">33</text>
-<text x="28" y="137" font-size="19" class="muted">Original repos</text>
-<text x="288" y="106" font-size="50" class="">6</text>
-<text x="288" y="137" font-size="19" class="muted">Primary languages</text>
-<text x="548" y="106" font-size="50" class="">4</text>
-<text x="548" y="137" font-size="19" class="muted">Stars received</text>
-<text x="28" y="188" font-size="19" class="">MOST USED  /  by repository count</text>
-<text x="28" y="224" font-size="20" class="">Java</text>
-<rect class="on" style="animation-delay:0ms" x="224" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:18ms" x="244" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:36ms" x="264" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:54ms" x="284" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:72ms" x="304" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:90ms" x="324" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:108ms" x="344" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:126ms" x="364" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:144ms" x="384" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:162ms" x="404" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:180ms" x="424" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:198ms" x="444" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:216ms" x="464" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:234ms" x="484" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:252ms" x="504" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:270ms" x="524" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:288ms" x="544" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:306ms" x="564" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:324ms" x="584" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:342ms" x="604" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:360ms" x="624" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:378ms" x="644" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:396ms" x="664" y="206" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:414ms" x="684" y="206" width="16" height="16" rx="3"/>
-<text x="726" y="222" font-size="18" class="">15</text>
-<text x="28" y="258" font-size="20" class="">TypeScript</text>
-<rect class="on" style="animation-delay:0ms" x="224" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:18ms" x="244" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:36ms" x="264" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:54ms" x="284" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:72ms" x="304" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:90ms" x="324" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:108ms" x="344" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:126ms" x="364" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:144ms" x="384" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:162ms" x="404" y="240" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:180ms" x="424" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:198ms" x="444" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:216ms" x="464" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:234ms" x="484" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:252ms" x="504" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:270ms" x="524" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:288ms" x="544" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:306ms" x="564" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:324ms" x="584" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:342ms" x="604" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:360ms" x="624" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:378ms" x="644" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:396ms" x="664" y="240" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:414ms" x="684" y="240" width="16" height="16" rx="3"/>
-<text x="726" y="256" font-size="18" class="">7</text>
-<text x="28" y="292" font-size="20" class="">Python</text>
-<rect class="on" style="animation-delay:0ms" x="224" y="274" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:18ms" x="244" y="274" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:36ms" x="264" y="274" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:54ms" x="284" y="274" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:72ms" x="304" y="274" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:90ms" x="324" y="274" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:108ms" x="344" y="274" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:126ms" x="364" y="274" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:144ms" x="384" y="274" width="16" height="16" rx="3"/>
-<rect class="on" style="animation-delay:162ms" x="404" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:180ms" x="424" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:198ms" x="444" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:216ms" x="464" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:234ms" x="484" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:252ms" x="504" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:270ms" x="524" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:288ms" x="544" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:306ms" x="564" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:324ms" x="584" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:342ms" x="604" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:360ms" x="624" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:378ms" x="644" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:396ms" x="664" y="274" width="16" height="16" rx="3"/>
-<rect class="off" style="animation-delay:414ms" x="684" y="274" width="16" height="16" rx="3"/>
-<text x="726" y="290" font-size="18" class="">6</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="218" viewBox="0 0 960 218" role="img" aria-labelledby="title">
+<title id="title">Public repositories excluding forks, grouped by primary language on 2026-12-29</title>
+<style>
+  text {font-family:Arial,Helvetica,sans-serif;fill:#fff6e8}
+  .label {fill:#c6c3e4}
+  .heading {font-family:monospace;fill:#ffba92;letter-spacing:1.5px}
+</style>
+<rect width="960" height="218" rx="18" fill="#141732"/>
+<path stroke="#383958" d="M473 34V184"/>
+
+<text x="45" y="53" font-size="18" class="heading" text-anchor="start">PUBLIC REPOS</text>
+<text x="430" y="53" font-size="17" class="label" text-anchor="end">2026-12-29</text>
+<text x="45" y="132" font-size="48" class="" text-anchor="start">33</text>
+<text x="45" y="166" font-size="20" class="label" text-anchor="start">Non-forks</text>
+<text x="189" y="132" font-size="48" class="" text-anchor="start">6</text>
+<text x="189" y="166" font-size="20" class="label" text-anchor="start">Languages</text>
+<text x="350" y="132" font-size="48" class="" text-anchor="start">4</text>
+<text x="350" y="166" font-size="20" class="label" text-anchor="start">Stars</text>
+<text x="515" y="53" font-size="18" class="heading" text-anchor="start">TOP LANGUAGES BY REPO</text>
+<text x="515" y="96" font-size="20" class="" text-anchor="start">Java</text>
+<rect x="662" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="674" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="686" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="698" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="710" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="722" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="734" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="746" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="758" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="770" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="782" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="794" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="806" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="818" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="830" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="842" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="854" y="82" width="9" height="14" fill="#ffb486"/>
+<rect x="866" y="82" width="9" height="14" fill="#ffb486"/>
+<text x="914" y="96" font-size="20" class="" text-anchor="end">15</text>
+<text x="515" y="135" font-size="20" class="" text-anchor="start">Python</text>
+<rect x="662" y="121" width="9" height="14" fill="#f4809a"/>
+<rect x="674" y="121" width="9" height="14" fill="#f4809a"/>
+<rect x="686" y="121" width="9" height="14" fill="#f4809a"/>
+<rect x="698" y="121" width="9" height="14" fill="#f4809a"/>
+<rect x="710" y="121" width="9" height="14" fill="#f4809a"/>
+<rect x="722" y="121" width="9" height="14" fill="#f4809a"/>
+<rect x="734" y="121" width="9" height="14" fill="#f4809a"/>
+<rect x="746" y="121" width="9" height="14" fill="#f4809a"/>
+<rect x="758" y="121" width="9" height="14" fill="#333654"/>
+<rect x="770" y="121" width="9" height="14" fill="#333654"/>
+<rect x="782" y="121" width="9" height="14" fill="#333654"/>
+<rect x="794" y="121" width="9" height="14" fill="#333654"/>
+<rect x="806" y="121" width="9" height="14" fill="#333654"/>
+<rect x="818" y="121" width="9" height="14" fill="#333654"/>
+<rect x="830" y="121" width="9" height="14" fill="#333654"/>
+<rect x="842" y="121" width="9" height="14" fill="#333654"/>
+<rect x="854" y="121" width="9" height="14" fill="#333654"/>
+<rect x="866" y="121" width="9" height="14" fill="#333654"/>
+<text x="914" y="135" font-size="20" class="" text-anchor="end">7</text>
+<text x="515" y="174" font-size="20" class="" text-anchor="start">TypeScript</text>
+<rect x="662" y="160" width="9" height="14" fill="#b39aef"/>
+<rect x="674" y="160" width="9" height="14" fill="#b39aef"/>
+<rect x="686" y="160" width="9" height="14" fill="#b39aef"/>
+<rect x="698" y="160" width="9" height="14" fill="#b39aef"/>
+<rect x="710" y="160" width="9" height="14" fill="#b39aef"/>
+<rect x="722" y="160" width="9" height="14" fill="#b39aef"/>
+<rect x="734" y="160" width="9" height="14" fill="#b39aef"/>
+<rect x="746" y="160" width="9" height="14" fill="#b39aef"/>
+<rect x="758" y="160" width="9" height="14" fill="#333654"/>
+<rect x="770" y="160" width="9" height="14" fill="#333654"/>
+<rect x="782" y="160" width="9" height="14" fill="#333654"/>
+<rect x="794" y="160" width="9" height="14" fill="#333654"/>
+<rect x="806" y="160" width="9" height="14" fill="#333654"/>
+<rect x="818" y="160" width="9" height="14" fill="#333654"/>
+<rect x="830" y="160" width="9" height="14" fill="#333654"/>
+<rect x="842" y="160" width="9" height="14" fill="#333654"/>
+<rect x="854" y="160" width="9" height="14" fill="#333654"/>
+<rect x="866" y="160" width="9" height="14" fill="#333654"/>
+<text x="914" y="174" font-size="20" class="" text-anchor="end">7</text>
 </svg>
